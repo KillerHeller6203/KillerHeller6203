@@ -34,7 +34,7 @@
 ```typescript
 const sounakDutta = {
   name: "Sounak Dutta (Rick)",
-  education: "B.Tech CSE @ VIT University (2022 - 2026)",
+  education: "B.Tech CSE @ VIT Chennai (2022 - 2026)",
   coreFocus: [
     "Real-Time Voice AI & WebSockets (sub-200ms audio streaming)",
     "LangGraph Agentic Workflows & Model Context Protocol (MCP)",

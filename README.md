@@ -40,14 +40,6 @@ const sounakDutta = {
     "LangGraph Agentic Workflows & Model Context Protocol (MCP)",
     "Semantic RAG & Vector Search Systems (FAISS, HyDE, MMR)",
     "Enterprise Knowledge Graphs & Natural Language to SQL"
-  ],
-  certifications: [
-    "AWS Academy Graduate: Cloud Architecting & Cloud Foundations",
-    "Oracle Certified Associate (OCA): Java SE 8/11"
-  ],
-  achievements: [
-    "Semi-Finalist, Flipkart GRiD 7.0 (Round 3 among 160K+ participants - Team Lead)",
-    "Participant, Walmart Global Tech Sparkathon (100K+ participants)"
   ]
 };
 ```
@@ -74,7 +66,7 @@ const sounakDutta = {
 
 ### 🎙️ 1. [AI Avatar Interaction System](https://github.com/KillerHeller6203/Ai-Avatar-Interaction)
 *Next.js 15, React 19, TypeScript, Python, FastAPI, WebSockets, Gemini API, Whisper STT, Edge TTS, Docker*
-- Real-time voice AI interviewer with sub-200ms bi-directional audio streaming, hands-free VAD turn-taking, 2D avatar lip-sync, and automated 100-point candidate scorecards.
+- Real-time voice AI interviewer with sub-200ms bi-directional audio streaming, hands-free VAD turn-taking, 2D avatar lip-sync, and automated 100-point scorecards.
 
 ### 🔍 2. [RAG Retrieval Strategy Benchmark](https://github.com/KillerHeller6203/Sementic-RAG-Vector-Search)
 *Python, FastAPI, FAISS, Sentence Transformers, Cross-Encoder, HyDE, MMR, Vertex AI*
@@ -90,31 +82,19 @@ const sounakDutta = {
 
 ---
 
-## 📜 Certifications & Achievements
-
-- 🏆 **Semi-Finalist, Flipkart GRiD 7.0**: Round 3 among **160K+ participants** (Led a 3-member team).
-- 🏬 **Walmart Global Tech Sparkathon**: Developed retail AI solution among **100K+ participants**.
-- ☁️ **AWS Academy Graduate**: Cloud Architecting & Cloud Foundations.
-- ☕ **Oracle Certified Associate (OCA)**: Java SE 8/11.
-
----
-
 ## 📫 Connect With Sounak
 
 <div align="center">
+  <a href="https://my-portfolio-pink-six-21.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Live_Site-C8F135?style=for-the-badge&logo=vercel&logoColor=111927" />
+  </a>
+  <a href="https://www.linkedin.com/in/dutta-sounak" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-dutta--sounak-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
   <a href="mailto:duttarick2030@gmail.com">
     <img src="https://img.shields.io/badge/Email-duttarick2030%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com">
-    <img src="https://img.shields.io/badge/LinkedIn-Sounak_Dutta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/KillerHeller6203">
     <img src="https://img.shields.io/badge/GitHub-KillerHeller6203-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Tech Quote" />
 </div>

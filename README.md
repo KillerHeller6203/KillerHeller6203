@@ -11,7 +11,7 @@
   </a>
 
   <p align="center">
-    <b>🚀 CS Undergraduate @ VIT Chennai | Building AI Systems & Modern Web Apps</b>
+    <b>🚀 CS Undergraduate @ VIT | Building AI Systems & Modern Web Apps</b>
   </p>
 
   <br/>
@@ -34,7 +34,7 @@
 ```typescript
 const sounakDutta = {
   name: "Sounak Dutta (Rick)",
-  education: "B.Tech CSE @ VIT Chennai (2022 - 2026)",
+  education: "B.Tech CSE @ VIT (2022 - 2026)",
   coreFocus: [
     "Real-Time Voice AI & WebSockets (sub-200ms audio streaming)",
     "LangGraph Agentic Workflows & Model Context Protocol (MCP)",

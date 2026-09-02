@@ -7,11 +7,11 @@
 
   <!-- Dynamic Typing Animation -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C8F135&center=true&vCenter=true&width=650&height=50&lines=Full-Stack+%26+AI+Developer;RAG+%26+Knowledge+Graph+Systems;LangGraph+%26+MCP+Architecture;CS+Undergraduate+%40+VIT+University" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C8F135&center=true&vCenter=true&width=650&height=50&lines=Full-Stack+%26+AI+Developer;RAG+%26+Knowledge+Graph+Systems;LangGraph+%26+MCP+Architecture;CS+Undergraduate+%40+Vellore+Institute+of+Technology" alt="Typing SVG" />
   </a>
 
   <p align="center">
-    <b>🚀 CS Undergraduate @ VIT University | Building AI Systems & Modern Web Apps</b>
+    <b>🚀 CS Undergraduate @ VIT Chennai | Building AI Systems & Modern Web Apps</b>
   </p>
 
   <br/>

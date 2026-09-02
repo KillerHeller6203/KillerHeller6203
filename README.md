@@ -1,13 +1,20 @@
 <div align="center">
 
-  <!-- Typing Header Animation -->
+  <!-- Animated Header Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=111927&height=200&section=header&text=Hi%20there,%20I'm%20Rick%20👋&fontSize=42&fontColor=C8F135&animation=twinkling" width="100%" />
+
+  <br/>
+
+  <!-- Reliable Typing Animation -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=C8F135&center=true&vCenter=true&width=600&height=70&lines=Hi+there!+I'm+Rick+👋;Full-Stack+%26+AI+Systems+Engineer;Building+Real-Time+Voice+AI+%26+RAG;Specialized+in+FastAPI+%26+Next.js" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C8F135&center=true&vCenter=true&width=600&height=50&lines=Full-Stack+%26+AI+Systems+Engineer;Building+Real-Time+Voice+AI+%26+RAG;Specialized+in+FastAPI+%26+Next.js" alt="Typing SVG" />
   </a>
 
   <p align="center">
     <b>🚀 Crafting Intelligent, Real-Time AI Systems & Next-Gen Web Applications</b>
   </p>
+
+  <br/>
 
   <!-- Animated Tech Badge Icons -->
   <p align="center">
@@ -72,14 +79,6 @@ const developer = {
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=KillerHeller6203&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="97%" />
-</div>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/KillerHeller6203/KillerHeller6203/output/github-contribution-grid-snake.svg" alt="Snake Animation" width="100%" />
 </div>
 
 ---

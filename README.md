@@ -7,11 +7,11 @@
 
   <!-- Dynamic Typing Animation -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C8F135&center=true&vCenter=true&width=650&height=50&lines=Full-Stack+%26+AI+Systems+Engineer;RAG+%26+Knowledge+Graph+Specialist;LangGraph+%26+MCP+Architecture;CS+Undergraduate+%40+VIT+University+(CGPA+8.7)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C8F135&center=true&vCenter=true&width=650&height=50&lines=Full-Stack+%26+AI+Developer;RAG+%26+Knowledge+Graph+Systems;LangGraph+%26+MCP+Architecture;CS+Undergraduate+%40+VIT+University" alt="Typing SVG" />
   </a>
 
   <p align="center">
-    <b>🚀 CS Undergraduate @ VIT University (CGPA: 8.7) | Building AI Systems & Modern Web Apps</b>
+    <b>🚀 CS Undergraduate @ VIT University | Building AI Systems & Modern Web Apps</b>
   </p>
 
   <br/>
@@ -34,7 +34,7 @@
 ```typescript
 const sounakDutta = {
   name: "Sounak Dutta (Rick)",
-  education: "B.Tech CSE @ VIT University (2022 - 2026) | CGPA: 8.7",
+  education: "B.Tech CSE @ VIT University (2022 - 2026)",
   coreFocus: [
     "Real-Time Voice AI & WebSockets (sub-200ms audio streaming)",
     "LangGraph Agentic Workflows & Model Context Protocol (MCP)",

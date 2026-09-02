@@ -40,7 +40,17 @@ const sounakDutta = {
     "LangGraph Agentic Workflows & Model Context Protocol (MCP)",
     "Semantic RAG & Vector Search Systems (FAISS, HyDE, MMR)",
     "Enterprise Knowledge Graphs & Natural Language to SQL"
-  ]
+  ],
+  hardWorker:true,
+  quickLearner:true,
+  problemSolver:true,
+  hireable:function() {
+    return(
+      this.hardWorker &&
+      this.problemSolver &&
+      this.skills.length >= 5
+    );
+  };
 };
 ```
 
@@ -82,7 +92,7 @@ const sounakDutta = {
 
 ---
 
-## 📫 Connect With Sounak
+## 📫 Connect With Me
 
 <div align="center">
   <a href="https://my-portfolio-pink-six-21.vercel.app" target="_blank">

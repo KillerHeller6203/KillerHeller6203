@@ -11,17 +11,17 @@
   </a>
 
   <p align="center">
-    <b>🚀 CS Undergraduate @ VIT | Building AI Systems & Modern Web Apps</b>
+    <b>Building Ruxip | Building AI Systems & Modern Web Apps</b>
   </p>
 
   <br/>
 
   <!-- Animated Skill Icons Grid -->
-  <p align="center">
+  <!--p align="center">
     <a href="https://skillicons.dev">
       <img src="https://skillicons.dev/icons?i=python,java,js,ts,react,nextjs,fastapi,django,postgres,mongodb,redis,docker,aws,git&perline=7" />
     </a>
-  </p>
+  </p-->
 
 </div>
 
@@ -29,7 +29,7 @@
 
 ---
 
-## ⚡ Developer Overview
+## Developer Overview
 
 ```typescript
 const sounakDutta = {
@@ -72,27 +72,27 @@ const sounakDutta = {
 
 ---
 
-## 🔬 Featured Projects
+## Featured Projects
 
-### 🎙️ 1. [AI Avatar Interaction System](https://github.com/KillerHeller6203/Ai-Avatar-Interaction)
+### 1. [AI Avatar Interaction System](https://github.com/KillerHeller6203/Ai-Avatar-Interaction)
 *Next.js 15, React 19, TypeScript, Python, FastAPI, WebSockets, Gemini API, Whisper STT, Edge TTS, Docker*
 - Real-time voice AI interviewer with sub-200ms bi-directional audio streaming, hands-free VAD turn-taking, 2D avatar lip-sync, and automated 100-point scorecards.
 
-### 🔍 2. [RAG Retrieval Strategy Benchmark](https://github.com/KillerHeller6203/Sementic-RAG-Vector-Search)
+### 2. [RAG Retrieval Strategy Benchmark](https://github.com/KillerHeller6203/Sementic-RAG-Vector-Search)
 *Python, FastAPI, FAISS, Sentence Transformers, Cross-Encoder, HyDE, MMR, Vertex AI*
 - Modular RAG pipeline benchmarking HyDE, Cross-Encoder reranking, and MMR, boosting retrieval quality by 25%.
 
-### 🕸️ 3. [SAP O2C Graph Explorer](https://github.com/KillerHeller6203/sap_o2c_graph_explorer)
+### 3. [SAP O2C Graph Explorer](https://github.com/KillerHeller6203/sap_o2c_graph_explorer)
 *Python, FastAPI, Gemini API, SQLite, D3.js*
 - Natural Language to SQL engine evaluating 19 SAP relational tables with schema grounding, prompt guardrails, and conversation memory.
 
-### 🎫 4. [Support Ticket System](https://github.com/KillerHeller6203/Improved-Support-Ticket-System)
+### 4. [Support Ticket System](https://github.com/KillerHeller6203/Improved-Support-Ticket-System)
 *React, Django REST Framework, PostgreSQL, Docker Compose, LLM Integration*
 - Containerized 3-tier support ticket platform with LLM-assisted classification, priority prediction, and fallback safety.
 
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 
 <div align="center">
   <a href="https://my-portfolio-pink-six-21.vercel.app" target="_blank">

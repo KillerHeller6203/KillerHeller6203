@@ -1,107 +1,53 @@
-<div align="center">
+<h1 align="center">Sounak Dutta</h1>
 
-  <!-- Animated Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=111927&height=200&section=header&text=Hi%20there,%20I'm%20Sounak%20Dutta%20👋&fontSize=38&fontColor=C8F135&animation=twinkling" width="100%" />
+<p align="center">
+  Backend &amp; AI engineer. I build systems that stay up, and AI agents you can trust.
+</p>
 
-  <br/>
-
-  <!-- Dynamic Typing Animation -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C8F135&center=true&vCenter=true&width=650&height=50&lines=Full-Stack+%26+AI+Developer;RAG+%26+Knowledge+Graph+Systems;LangGraph+%26+MCP+Architecture;CS+Undergraduate+%40+Vellore+Institute+of+Technology" alt="Typing SVG" />
-  </a>
-
-  <p align="center">
-    <b>Building Ruxip | Building AI Systems & Modern Web Apps</b>
-  </p>
-
-  <br/>
-
-  <!-- Animated Skill Icons Grid -->
-  <!--p align="center">
-    <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=python,java,js,ts,react,nextjs,fastapi,django,postgres,mongodb,redis,docker,aws,git&perline=7" />
-    </a>
-  </p-->
-
-</div>
+<p align="center">
+  <a href="https://sounakdutta.dev"><img src="https://img.shields.io/badge/Portfolio-sounakdutta.dev-8b5cf6?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://ruxip.site"><img src="https://img.shields.io/badge/Ruxip-ruxip.site-18181b?style=flat-square" alt="Ruxip" /></a>
+  <a href="https://www.linkedin.com/in/dutta-sounak"><img src="https://img.shields.io/badge/LinkedIn-dutta--sounak-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:duttarick2030@gmail.com"><img src="https://img.shields.io/badge/Email-get_in_touch-18181b?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 <br/>
 
----
+## What I'm doing now
 
-## Developer Overview
+- **Software engineering intern at Mentoria**: I built the AI resume editor, hardened the email outreach engine, and work on reliability across a FastAPI and Next.js platform.
+- **Building [Ruxip](https://ruxip.site)** on my own: a Windows AI agent that asks before it acts. Desktop app, server, website and billing are all mine.
+- Open to backend and AI engineering roles.
 
-```typescript
-const sounakDutta = {
-  name: "Sounak Dutta (Rick)",
-  education: "B.Tech CSE @ VIT (2022 - 2026)",
-  coreFocus: [
-    "Real-Time Voice AI & WebSockets (sub-200ms audio streaming)",
-    "LangGraph Agentic Workflows & Model Context Protocol (MCP)",
-    "Semantic RAG & Vector Search Systems (FAISS, HyDE, MMR)",
-    "Enterprise Knowledge Graphs & Natural Language to SQL"
-  ],
-  hardWorker:true,
-  quickLearner:true,
-  problemSolver:true,
-  hireable:function() {
-    return(
-      this.hardWorker &&
-      this.problemSolver &&
-      this.skills.length >= 5
-    );
-  };
-};
-```
+## Ruxip
 
----
+An AI helper for Windows where the AI never runs commands by itself. It picks from a fixed menu of actions, and my code validates, previews, runs and logs each one, with undo.
 
-## 🛠️ Technical Skills & Stack
+`C# / .NET 8` · `WPF` · `ASP.NET Core` · `xUnit` · `Next.js` · `Supabase` · `Razorpay`
 
-<div align="center">
+[Website](https://ruxip.site) · [Case study](https://sounakdutta.dev/ruxip)
 
-| Category | Technical Stack |
-| :--- | :--- |
-| **Languages** | `Python`, `JavaScript`, `TypeScript`, `Java`, `SQL` |
-| **AI & Agentic Systems** | `Generative AI`, `LLMs`, `LangChain`, `LangGraph`, `MCP`, `Prompt Engineering`, `Hugging Face`, `Gemini API` |
-| **Backend & APIs** | `FastAPI`, `Django / DRF`, `REST APIs`, `WebSockets`, `Celery`, `Redis`, `Inngest` |
-| **Vector DBs & Storage** | `FAISS`, `Qdrant`, `PostgreSQL`, `MongoDB`, `MySQL`, `SQLite`, `Embeddings`, `Semantic Search` |
-| **DevOps & Cloud** | `Docker / Docker Compose`, `AWS (EC2, S3)`, `Git / GitHub Actions`, `Render`, `Vercel`, `Sentry` |
+## Selected work
 
-</div>
+| Project | What it does | Stack |
+| :-- | :-- | :-- |
+| [**AI Avatar Interview**](https://github.com/KillerHeller6203/Ai-Avatar-Interaction) ([live](https://frontend-nine-zeta-70.vercel.app/)) | Real-time voice interviewer with sub-200ms audio streaming and an automated scorecard | Next.js, FastAPI, WebSockets, Gemini |
+| [**RAG Retrieval Benchmark**](https://github.com/KillerHeller6203/Teleport-Sementic-RAG-Vector-Search) ([live](https://teleport-sementic-rag-vector-search-psi.vercel.app/)) | Compares HyDE, reranking and MMR, improving retrieval quality by 25% | Python, FAISS, FastAPI |
+| [**SAP O2C Graph Explorer**](https://github.com/KillerHeller6203/sap_o2c_graph_explorer) ([live](https://sap-o2c-graph-explorer-2nd1.onrender.com/)) | Ask questions in plain English over 19 SAP tables, answered with SQL | FastAPI, Gemini, SQLite, D3.js |
+| [**Microservices Blog Platform**](https://github.com/KillerHeller6203/blog-microservices-backend) | A monolith split into user, post, category and auth services behind a gateway, secured with JWT | Java, Spring Boot, Docker |
+| [**Support Ticket System**](https://github.com/KillerHeller6203/Improved-Support-Ticket-System) | Three-tier ticket platform with LLM-assisted classification | React, Django, PostgreSQL, Docker |
 
----
+More on [sounakdutta.dev](https://sounakdutta.dev).
 
-## Featured Projects
+## Stack
 
-### 1. [AI Avatar Interaction System](https://github.com/KillerHeller6203/Ai-Avatar-Interaction)
-*Next.js 15, React 19, TypeScript, Python, FastAPI, WebSockets, Gemini API, Whisper STT, Edge TTS, Docker*
-- Real-time voice AI interviewer with sub-200ms bi-directional audio streaming, hands-free VAD turn-taking, 2D avatar lip-sync, and automated 100-point scorecards.
+**Languages:** Python · TypeScript · JavaScript · C# · Java · SQL
+**Backend:** FastAPI · Django · ASP.NET Core · Celery · Redis · WebSockets
+**AI:** LangGraph · MCP · RAG · FAISS · Gemini API · prompt engineering
+**Data and infra:** PostgreSQL · MongoDB · Docker · AWS · Render · Vercel · Sentry
 
-### 2. [RAG Retrieval Strategy Benchmark](https://github.com/KillerHeller6203/Sementic-RAG-Vector-Search)
-*Python, FastAPI, FAISS, Sentence Transformers, Cross-Encoder, HyDE, MMR, Vertex AI*
-- Modular RAG pipeline benchmarking HyDE, Cross-Encoder reranking, and MMR, boosting retrieval quality by 25%.
+<br/>
 
-### 3. [SAP O2C Graph Explorer](https://github.com/KillerHeller6203/sap_o2c_graph_explorer)
-*Python, FastAPI, Gemini API, SQLite, D3.js*
-- Natural Language to SQL engine evaluating 19 SAP relational tables with schema grounding, prompt guardrails, and conversation memory.
-
-### 4. [Support Ticket System](https://github.com/KillerHeller6203/Improved-Support-Ticket-System)
-*React, Django REST Framework, PostgreSQL, Docker Compose, LLM Integration*
-- Containerized 3-tier support ticket platform with LLM-assisted classification, priority prediction, and fallback safety.
-
----
-
-## Connect With Me
-
-<div align="center">
-  <a href="https://my-portfolio-pink-six-21.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Live_Site-C8F135?style=for-the-badge&logo=vercel&logoColor=111927" />
-  </a>
-  <a href="https://www.linkedin.com/in/dutta-sounak" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-dutta--sounak-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:duttarick2030@gmail.com">
-    <img src="https://img.shields.io/badge/Email-duttarick2030%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</div>
+<p align="center">
+  <sub>Based in Kolkata, India (IST)</sub>
+</p>
